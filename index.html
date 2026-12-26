@@ -4,8 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kailash Kumar | DevOps Engineer &amp; Blogger</title>
-<meta name="description" content="Kailash Kumar is a DevOps engineer with 3.6+ years in AWS, Kubernetes, CI/CD and Linux. Also a traveller, blogger and photographer from Rajasthan, India.">
-<meta name="theme-color" content="#FFC21A">
+<meta name="description" content="Kailash Kumar is a DevOps engineer with 4+ years in AWS, Kubernetes, CI/CD and Linux. Also a traveller, blogger and photographer from Rajasthan, India.">
+<meta name="theme-color" content="#FFE8DC">
 <link rel="canonical" href="https://kailash-eta.vercel.app/">
 <meta property="og:title" content="Kailash Kumar | DevOps Engineer &amp; Blogger">
 <meta property="og:description" content="Building systems by day, writing stories by night.">
@@ -13,7 +13,7 @@
 <meta property="og:url" content="https://kailash-eta.vercel.app/">
 <meta property="og:image" content="https://kailash-eta.vercel.app/assets/img/beach.webp">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23FFC21A'/%3E%3Ctext x='32' y='44' font-size='36' font-weight='800' text-anchor='middle' font-family='Arial' fill='%231A1464'%3EK%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23FFC4AE'/%3E%3Ctext x='32' y='44' font-size='36' font-weight='800' text-anchor='middle' font-family='Arial' fill='%2343152A'%3EK%3C/text%3E%3C/svg%3E">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Kailash Kumar","jobTitle":"DevOps Engineer","url":"https://kailash-eta.vercel.app/","image":"https://kailash-eta.vercel.app/assets/img/beach.webp","worksFor":{"@type":"Organization","name":"Media Tech Temple"},"address":{"@type":"PostalAddress","addressLocality":"Didwana","addressRegion":"Rajasthan","addressCountry":"IN"},"sameAs":["https://www.linkedin.com/in/kailash-kumar-28a611277/"]}
 </script>
@@ -32,13 +32,14 @@ document.documentElement.setAttribute('data-theme',t)})();
 /* ---------- Colours: change the whole site from here ---------- */
 :root,.as-day{
   color-scheme:light;
-  --bg:#fff;--ink:#1A1464;--soft:#4B4685;--rule:#D9D6EC;--accent:#C4265A;
-  --field:#FFC21A;--field-ink:#1A1464;            /* nav, achievements, gallery */
-  --rose:#FFD9D6;                                 /* life section */
-  --sky1:#FFC21A;--sky2:#FF9672;
-  --far:#FA8468;--mid:#DE4C78;--near:#7D2A86;--win:#5C1C6C;
-  --lake:#FFB3A3;--ripple:#FFE1D2;
-  --wall:#FFF7EA;--shade:#F2D3B0;--trim:#DE4C78;--dome:#1A1464;--domelit:#3A32A0;
+  --bg:#fff;--ink:#43152A;--soft:#76505F;--rule:#EFDAD6;--accent:#B23A48;
+  --field:#FFDCCF;--field-ink:#43152A;            /* achievements, gallery */
+  --rose:#FFF3EC;                                 /* life section */
+  --sky1:#FFE8DC;--sky2:#FFC4AE;
+  --far:#F0AE98;--mid:#D4776B;--near:#9A4150;--win:#6B2738;
+  --lake:#F9CDBD;--ripple:#FFF1EA;
+  --wall:#FFF9F3;--shade:#F0D0BE;--trim:#B23A48;--dome:#43152A;--domelit:#74304B;
+  --pop:#FFC4AE;--pop-ink:#43152A;--line:#7A4159;--node:#E0A0A0;--dim:#F0D3D3;
 }
 :root[data-theme=night],.as-night{
   color-scheme:dark;
@@ -49,6 +50,7 @@ document.documentElement.setAttribute('data-theme',t)})();
   --far:#2A3FA0;--mid:#1E2A80;--near:#10144F;--win:#FFC94A;
   --lake:#1B2C86;--ripple:#5F7BE0;
   --wall:#3B429F;--shade:#2A3088;--trim:#FFC21A;--dome:#10144F;--domelit:#262C80;
+  --pop:#FFC21A;--pop-ink:#1A1464;--line:#463FA0;--node:#8B84E0;--dim:#C9C5F2;
 }
 
 /* ---------- Base ---------- */
@@ -76,8 +78,8 @@ h3{font-size:1.35rem;font-weight:700}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.55rem 1.4rem;border:2px solid currentColor;border-radius:10px;background:none;color:inherit;font:650 1.05rem/1.2 'Anek Latin',system-ui,sans-serif;text-decoration:none;cursor:pointer;transition:background-color .15s,color .15s,transform .15s}
 .btn:hover{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .btn:active{transform:translateY(2px)}
-.btn.solid{background:#1A1464;border-color:#1A1464;color:#fff}
-.btn.solid:hover{background:#C4265A;border-color:#C4265A}
+.btn.solid{background:var(--btn);border-color:var(--btn);color:#fff}
+.btn.solid:hover{background:var(--accent);border-color:var(--accent)}
 :root[data-theme=night] .btn.solid,.as-night .btn.solid{background:#FFC21A;border-color:#FFC21A;color:#1A1464}
 :root[data-theme=night] .btn.solid:hover,.as-night .btn.solid:hover{background:#fff;border-color:#fff}
 
@@ -104,17 +106,17 @@ h3{font-size:1.35rem;font-weight:700}
 @media(max-width:400px){.brand span{display:none}}
 
 /* ---------- Hero ---------- */
-:root{--town:max(100vw,1100px)}
+:root{--town:max(100vw,1100px);--d1:#FFE8DC;--d2:#FFC4AE;--sun:#FFFBF4;--btn:#43152A;--deep:#43152A}
 .hero{position:relative;isolation:isolate;overflow:hidden;background:var(--sky1);min-height:min(calc(100svh - 68px),900px);display:flex}
 .sky,.stars{position:absolute;inset:0;z-index:-5}
 .sky{background:linear-gradient(var(--sky1) 25%,var(--sky2) 88%)}
 .sky.n{opacity:0;transition:opacity 1s;background:linear-gradient(#0A0D42 15%,#2B48B5 90%)}
-.sky.d{background:linear-gradient(#FFC21A 25%,#FF9672 88%)}
+.sky.d{background:linear-gradient(var(--d1) 25%,var(--d2) 88%)}
 [data-theme=night] .sky.n{opacity:1}
 .stars{opacity:0;transition:opacity 1.2s;background-image:radial-gradient(circle,#fff 1.2px,transparent 1.8px),radial-gradient(circle,#fff9 1px,transparent 1.6px),radial-gradient(circle,#FFE6A0 1.5px,transparent 2.2px);background-size:190px 170px,113px 131px,370px 290px;background-position:20px 30px,70px 90px,200px 60px;-webkit-mask:linear-gradient(#000,transparent 65%);mask:linear-gradient(#000,transparent 65%)}
 [data-theme=night] .stars{opacity:.8}
 .orb{position:absolute;z-index:-4;width:clamp(210px,27vw,430px);aspect-ratio:1;border-radius:50%;right:23vw;top:9%;transition:transform 1.3s cubic-bezier(.5,0,.2,1)}
-.sun{background:#FFF1BF}
+.sun{background:var(--sun)}
 .moon{background:#F1EFFF;box-shadow:inset -26px -18px 0 #CFD2F7;transform:translateY(110vh);width:clamp(150px,17vw,270px);right:30vw}
 [data-theme=night] .sun{transform:translateY(110vh)}
 [data-theme=night] .moon{transform:none}
@@ -161,24 +163,24 @@ dt{font-weight:650}dd{overflow-wrap:anywhere}
 @media(max-width:760px){.about{grid-template-columns:minmax(0,1fr)}.about>img{max-height:480px}}
 
 /* ---------- Pipeline ---------- */
-#skills{background:#1A1464;color:#fff;--soft:#C9C5F2;--rule:#463FA0;--accent:#FFC21A;--ink:#fff;--bg:#1A1464}
+#skills{background:var(--deep);color:#fff;--soft:var(--dim);--rule:var(--line);--accent:var(--pop);--ink:#fff;--bg:var(--deep)}
 :root[data-theme=night] #skills{background:#070933;--bg:#070933}
 .pipehead{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:end}
 .pipe{display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
 .pipe li.st{position:relative;padding:52px 18px 0 0}
 .st::before{content:'';position:absolute;top:14px;left:0;right:0;height:6px;background:var(--rule);transition:background-color .3s}
-.st::after{content:'';position:absolute;top:0;left:0;width:34px;height:34px;border-radius:50%;background:var(--bg);border:6px solid #8B84E0;transition:background-color .3s,border-color .3s}
-.st[data-s=run]::after{border-color:#FFC21A;background:#FFC21A;animation:pulse .7s ease-in-out infinite alternate}
+.st::after{content:'';position:absolute;top:0;left:0;width:34px;height:34px;border-radius:50%;background:var(--bg);border:6px solid var(--node);transition:background-color .3s,border-color .3s}
+.st[data-s=run]::after{border-color:var(--pop);background:var(--pop);animation:pulse .7s ease-in-out infinite alternate}
 .st[data-s=ok]::after,.st[data-s=ok]::before{background:#4FE0A0;border-color:#4FE0A0}
 .st[data-s=fail]::after{background:#FF6B8B;border-color:#FF6B8B}
-.st[data-s=back]::after{background:var(--bg);border-color:#FFC21A}
-.st[data-s=back]::before{background:#FFC21A}
+.st[data-s=back]::after{background:var(--bg);border-color:var(--pop)}
+.st[data-s=back]::before{background:var(--pop)}
 @keyframes pulse{to{transform:scale(1.25)}}
 .st h3{font-size:1.6rem}
 .st small{display:block;min-height:1.7em;font-size:1rem;font-weight:600;color:var(--accent)}
 .st ul{margin-top:.4rem;line-height:1.75}
 #status{margin-top:1.8rem;font-size:1.2rem;font-weight:600;min-height:1.6em}
-.linux{margin-top:1.4rem;background:#FFC21A;color:#1A1464;border-radius:12px;padding:clamp(18px,2.6vw,32px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.2fr);gap:12px 40px;align-items:center}
+.linux{margin-top:1.4rem;background:var(--pop);color:var(--pop-ink);border-radius:12px;padding:clamp(18px,2.6vw,32px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.2fr);gap:12px 40px;align-items:center}
 .linux h3{font-size:clamp(1.5rem,2.4vw,2rem)}
 .linux p{font-weight:550;line-height:1.7}
 .certs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px;margin-top:1.2rem}
@@ -307,7 +309,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 3
       <p class="role">DevOps engineer and travel blogger from Rajasthan</p>
       <h1><span>Kailash</span> <span>Kumar</span></h1>
       <p class="tag">Building systems by day, writing stories by night.</p>
-      <p class="desc">3.6+ years of hands-on work in cloud infrastructure, CI/CD and Linux. Currently at Media Tech Temple, keeping production quiet.</p>
+      <p class="desc">4+ years of hands-on work in cloud infrastructure, CI/CD and Linux. Currently at Media Tech Temple, keeping production quiet.</p>
       <div class="acts">
         <a class="btn solid" href="#experience">View my work</a>
         <a class="btn" href="#contact">Say hello</a>
@@ -353,7 +355,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 3
       <p>I currently work at <strong>Media Tech Temple</strong> as a Server/DevOps Engineer, managing Linux servers, CI/CD pipelines, AWS cloud and full observability stacks. Before that, I spent 2+ years at <strong>Angara Ecommerce Pvt. Ltd.</strong></p>
       <p>The through-line in both halves is the same: <strong>pay attention, then make it repeatable.</strong> A good pipeline and a good story are both built from noticing the small thing everyone else scrolled past.</p>
       <div class="facts">
-        <div><b>3.6+</b>years of experience</div>
+        <div><b>4+</b>years of experience</div>
         <div><b>5</b>certifications</div>
         <div><b>2</b>companies</div>
       </div>
@@ -374,7 +376,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 3
         <p class="lead">The tools I use, in the order a release meets them. Send one through and see what happens.</p>
       </div>
       <div class="acts">
-        <button class="btn solid" id="ship" type="button" style="background:#FFC21A;border-color:#FFC21A;color:#1A1464">Ship a release</button>
+        <button class="btn solid" id="ship" type="button" style="background:var(--pop);border-color:var(--pop);color:var(--pop-ink)">Ship a release</button>
         <button class="btn" id="broken" type="button">Ship a broken one</button>
       </div>
     </header>
@@ -641,7 +643,7 @@ $$('.town').forEach((svg,i)=>{
 const paint=(t,save)=>{
   root.dataset.theme=t;
   $$('[data-set]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.set===t));
-  $('meta[name=theme-color]').content=t==='night'?'#0A0D42':'#FFC21A';
+  $('meta[name=theme-color]').content=t==='night'?'#0A0D42':'#FFE8DC';
   if(save)try{localStorage.setItem('kk-theme',t)}catch(e){}
 };
 paint(root.dataset.theme);

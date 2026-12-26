@@ -3,6 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Laptops get the 3D drive. Phones, reduced motion, no WebGL, deep links and ?simple stay here. -->
+<script>
+(function(){try{
+if(location.search.indexOf('simple')>-1||location.hash)return;
+if(!matchMedia('(min-width:900px) and (hover:hover) and (pointer:fine)').matches||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+if(!document.createElement('canvas').getContext('webgl2'))return;
+location.replace('3d.html')}catch(e){}})();
+</script>
 <title>Kailash Kumar | Traveller, blogger, engineer</title>
 <meta name="description" content="The personal site of Kailash Kumar: road trips, photos, blog posts and life in Rajasthan, India. DevOps engineer by day.">
 <meta name="theme-color" content="#FFE8DC">
@@ -91,6 +99,7 @@ h3{font-size:1.35rem;font-weight:700}
 .menu a:not(.btn){font-weight:600;text-decoration:none;padding:.6rem 0}
 .menu a:not(.btn):hover,.menu a[aria-current]:not(.btn){text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:.35em}
 .menu .btn{min-height:44px}
+@media(max-width:899px),(hover:none){.menu a.only3d{display:none}}
 .shift{display:flex;border:2px solid currentColor;border-radius:10px;overflow:hidden;flex:none}
 .shift button{min-height:42px;padding:0 .8rem;border:0;background:none;color:inherit;font:650 1rem 'Anek Latin',system-ui,sans-serif;cursor:pointer}
 .shift button[aria-pressed=true]{background:var(--ink);color:var(--sky1)}
@@ -275,6 +284,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 3
       <a href="#gallery">Photos</a>
       <a href="#blog">Blog</a>
       <a href="#skills">My work</a>
+      <a class="only3d" href="3d.html">3D drive</a>
       <a class="btn solid" href="#contact">Say hello</a>
     </nav>
     <div class="shift" role="group" aria-label="Page theme">
